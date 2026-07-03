@@ -19,5 +19,6 @@ void main() {
   print('$number x 7 = ${number * 7}');
   print('$number x 8 = ${number * 8}');
   print('$number x 9 = ${number * 9}');
+  
   print('$number x 10 = ${number * 10}');
 }
