@@ -21,4 +21,14 @@ void main() {
   print('$number x 9 = ${number * 9}');
   
   print('$number x 10 = ${number * 10}');
+
+
+  int num1 = 10;
+  int num2 = 5;
+
+  int result = num1 * num2;
+
+  print("First Number: $num1");
+  print("Second Number: $num2");
+  print("Multiplication = $result");
 }
